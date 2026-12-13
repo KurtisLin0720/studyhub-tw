@@ -1,46 +1,20 @@
 <!doctype html>
-<html lang="zh-Hant">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0b1020">
-<meta name="description" content="StudyHub TW 台灣學生免費學習工具：會考倒數、番茄鐘、成績計算與讀書計畫。">
-<title>StudyHub TW｜學生工具站</title>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1020"><meta name="description" content="StudyHub TW 台灣學生免費學習工具"><title>StudyHub TW｜學習工具首頁</title>
 <style>
-:root{--bg:#0b1020;--panel:#131b2e;--line:#25314b;--text:#eef3ff;--muted:#9aa9c4;--accent:#7c9cff;--green:#69e0b1}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0,#1b2b50 0,transparent 40%),var(--bg);color:var(--text);font:16px system-ui,-apple-system,"Noto Sans TC",sans-serif}
-header,main,footer{width:min(100% - 32px,980px);margin:auto}header{padding:24px 0;display:flex;justify-content:space-between;align-items:center}.logo{font-weight:800;letter-spacing:.3px}.logo span{color:var(--accent)}.tag{font-size:12px;color:var(--green);border:1px solid #2b705b;padding:5px 9px;border-radius:30px}
-.hero{padding:30px 0 24px}.eyebrow{color:var(--green);font-size:13px;font-weight:700;letter-spacing:1px}h1{font-size:clamp(30px,7vw,52px);line-height:1.12;margin:12px 0}p{color:var(--muted);line-height:1.7}.hero p{max-width:600px}
-.panel{background:linear-gradient(145deg,#17223a,#111829);border:1px solid var(--line);border-radius:20px;padding:20px;margin:18px 0}.panel h2{margin:0 0 12px;font-size:19px}.count{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin:18px 0}.unit{background:#0c1426;border:1px solid #283652;border-radius:14px;padding:12px 5px;text-align:center}.num{font-size:clamp(24px,7vw,38px);font-weight:800;color:#dce5ff;font-variant-numeric:tabular-nums}.unit small{display:block;color:var(--muted);font-size:12px}
-input,button,textarea{font:inherit}input,textarea{background:#0b1426;border:1px solid var(--line);color:var(--text);border-radius:10px;padding:11px;max-width:100%}button{background:var(--accent);border:0;color:#071020;font-weight:750;border-radius:11px;padding:11px 15px;cursor:pointer}button.secondary{background:#26334d;color:var(--text)}.row{display:flex;flex-wrap:wrap;gap:9px;align-items:center}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px}.tool{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px}.tool .emoji{font-size:26px}.tool h3{margin:9px 0}.tool p{font-size:14px;margin:0 0 12px}.bigtime{font-size:42px;font-weight:800;font-variant-numeric:tabular-nums;margin:10px 0}.result{color:var(--green);font-weight:700;margin-top:10px}.note{font-size:12px;color:var(--muted)}footer{padding:28px 0 40px;border-top:1px solid var(--line);margin-top:28px}
-@media(max-width:480px){header{padding:18px 0}.panel{padding:16px}.count{gap:6px}.unit{padding:10px 2px}}
-</style>
-</head>
-<body>
-<header><div class="logo">StudyHub <span>TW</span></div><div class="tag">免費學生工具</div></header>
-<main>
-<section class="hero"><div class="eyebrow">STUDY SMARTER, NOT HARDER</div><h1>讓每一次努力<br>都更有方向。</h1><p>為台灣學生打造的簡單學習工具。倒數、專注、計算與規劃，集中在一個手機友善的頁面。</p></section>
-<section class="panel"><h2>🎯 會考倒數</h2><p>預設日期可自行修改；官方日期公布後記得更新。</p><div class="row"><label for="examdate">目標日期</label><input id="examdate" type="date" value="2027-05-16"><button id="saveDate">設定日期</button></div><div class="count" id="count"><div class="unit"><div class="num">—</div><small>天</small></div><div class="unit"><div class="num">—</div><small>時</small></div><div class="unit"><div class="num">—</div><small>分</small></div><div class="unit"><div class="num">—</div><small>秒</small></div></div><div id="countLabel" class="note">倒數目標日期</div></section>
+:root{--bg:#0b1020;--panel:#141e33;--line:#293854;--text:#f1f5ff;--muted:#aab7ce;--accent:#91aaff;--green:#7be2bc}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0,#1d2c50,transparent 42%),var(--bg);color:var(--text);font:16px/1.7 system-ui,-apple-system,"Noto Sans TC",sans-serif;letter-spacing:.15px}
+.wrap{width:min(100% - 34px,900px);margin:auto}header{padding:23px 0;display:flex;justify-content:space-between;align-items:center}.logo{font-size:20px;font-weight:850;letter-spacing:.3px}.logo span{color:var(--accent)}.tag{font-size:12px;color:var(--green);border:1px solid #2b705b;border-radius:99px;padding:4px 10px}
+.hero{padding:28px 0 20px}.eyebrow{font-size:12px;font-weight:800;letter-spacing:1.8px;color:var(--green)}h1{font-size:clamp(32px,7vw,48px);line-height:1.28;letter-spacing:-.6px;margin:10px 0 12px}p{color:var(--muted);margin:0 0 12px}.hero p{font-size:16px;max-width:650px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:15px;margin:20px 0}.card{display:block;text-decoration:none;color:inherit;background:linear-gradient(145deg,#17233b,#121a2b);border:1px solid var(--line);border-radius:19px;padding:21px;transition:transform .15s,border-color .15s}.card:hover{transform:translateY(-2px);border-color:#718ce0}.emoji{font-size:28px}.card h2{font-size:20px;line-height:1.4;margin:8px 0}.card p{font-size:14px;min-height:48px}.go{display:inline-block;color:var(--accent);font-size:14px;font-weight:750;margin-top:5px}
+.ad{margin:22px 0;padding:14px;border:1px dashed #3a4965;border-radius:14px;text-align:center;color:#8c9bb5;font-size:12px;background:#0e1728}.ad strong{display:block;color:#9eabc2;font-size:11px;letter-spacing:1px;margin-bottom:3px}
+footer{padding:26px 0 36px;border-top:1px solid var(--line);margin-top:25px;font-size:13px}
+@media(max-width:480px){header{padding:18px 0}.card{padding:18px}h1{font-size:32px}}
+</style></head><body><header class="wrap"><div class="logo">StudyHub <span>TW</span></div><div class="tag">免費學生工具</div></header>
+<main class="wrap"><section class="hero"><div class="eyebrow">STUDY SMARTER, NOT HARDER</div><h1>讓每一次努力<br>都更有方向。</h1><p>選擇一個工具開始使用。每項功能都有自己的獨立頁面，介面更清楚、操作更專注。</p></section>
+<div class="ad"><strong>ADVERTISEMENT · 廣告版位</strong>廣告將在廣告平台完成設定與審核後顯示。</div>
 <section class="grid">
-<article class="tool"><div class="emoji">🍅</div><h3>番茄鐘</h3><p>設定一段專注時間，休息一下再繼續。</p><div class="row"><input id="mins" type="number" min="1" max="180" value="25" style="width:90px" aria-label="專注分鐘"><span>分鐘</span></div><div class="bigtime" id="timer">25:00</div><div class="row"><button id="start">開始</button><button class="secondary" id="pause">暫停</button><button class="secondary" id="reset">重設</button></div></article>
-<article class="tool"><div class="emoji">🧮</div><h3>成績平均計算</h3><p>輸入各科分數，以簡單平均計算。</p><textarea id="scores" rows="3" placeholder="例如：85, 92, 78, 88" style="width:100%"></textarea><button id="calc">計算平均</button><div class="result" id="average"></div><div class="note">此工具計算的是未加權平均。</div></article>
-<article class="tool"><div class="emoji">📝</div><h3>今日讀書計畫</h3><p>內容會儲存在目前裝置的瀏覽器。</p><textarea id="plan" rows="4" style="width:100%" placeholder="例：數學複習第 2 章、英文背單字…"></textarea><div class="row" style="margin-top:9px"><button id="savePlan">儲存計畫</button><button class="secondary" id="clearPlan">清除</button></div><div class="note" id="planStatus"></div></article>
-</section>
-</main>
-<footer><div class="logo">StudyHub <span>TW</span></div><p class="note">免費學習工具・持續改進中<br>此網站目前為測試版，未設置廣告。使用者資料僅儲存在自己的瀏覽器。</p></footer>
-<script>
-const $=id=>document.getElementById(id);
-let target=new Date(($('examdate').value||'2027-05-16')+'T00:00:00');
-function countdown(){let diff=Math.max(0,target.getTime()-Date.now()),sec=Math.floor(diff/1000);let vals=[Math.floor(sec/86400),Math.floor(sec%86400/3600),Math.floor(sec%3600/60),sec%60];$('count').innerHTML=vals.map((n,i)=>`<div class="unit"><div class="num">${String(n).padStart(i?2:1,'0')}</div><small>${['天','時','分','秒'][i]}</small></div>`).join('');$('countLabel').textContent=diff?'距離設定的目標日期':'目標日期已到。'}
-$('saveDate').onclick=()=>{if(!$('examdate').value)return;target=new Date($('examdate').value+'T00:00:00');countdown()};
-countdown();setInterval(countdown,1000);
-let remaining=25*60,interval=null;
-function renderTimer(){$('timer').textContent=String(Math.floor(remaining/60)).padStart(2,'0')+':'+String(remaining%60).padStart(2,'0')}
-$('mins').onchange=()=>{let m=Math.min(180,Math.max(1,Number($('mins').value)||25));$('mins').value=m;if(!interval){remaining=m*60;renderTimer()}};
-$('start').onclick=()=>{if(interval)return;interval=setInterval(()=>{if(remaining>0){remaining--;renderTimer()}else{clearInterval(interval);interval=null;alert('專注時間完成！記得休息。')}},1000)};
-$('pause').onclick=()=>{clearInterval(interval);interval=null};$('reset').onclick=()=>{clearInterval(interval);interval=null;remaining=(Number($('mins').value)||25)*60;renderTimer()};renderTimer();
-$('calc').onclick=()=>{let a=$('scores').value.split(/[,，\s]+/).map(Number).filter(n=>Number.isFinite(n)&&n>=0&&n<=100);$('average').textContent=a.length?'平均：'+(a.reduce((x,y)=>x+y,0)/a.length).toFixed(2)+' 分':'請輸入 0～100 的分數'};
-try{$('plan').value=localStorage.getItem('studyhub-plan')||''}catch(e){}
-$('savePlan').onclick=()=>{try{localStorage.setItem('studyhub-plan',$('plan').value);$('planStatus').textContent='已儲存在此裝置。'}catch(e){$('planStatus').textContent='此瀏覽器不支援本機儲存。'}};
-$('clearPlan').onclick=()=>{ $('plan').value='';try{localStorage.removeItem('studyhub-plan')}catch(e){} $('planStatus').textContent='已清除。'};
-</script>
-</body></html>
+<a class="card" href="countdown.html"><div class="emoji">🎯</div><h2>會考倒數</h2><p>設定目標日期，清楚掌握剩餘天數、時數與每一秒。</p><span class="go">開啟工具　→</span></a>
+<a class="card" href="pomodoro.html"><div class="emoji">🍅</div><h2>番茄鐘</h2><p>安排專注時間，搭配短暫休息，建立讀書節奏。</p><span class="go">開啟工具　→</span></a>
+<a class="card" href="average.html"><div class="emoji">🧮</div><h2>成績平均計算</h2><p>輸入各科分數，快速計算未加權平均。</p><span class="go">開啟工具　→</span></a>
+<a class="card" href="plan.html"><div class="emoji">📝</div><h2>今日讀書計畫</h2><p>把今日任務寫下來並儲存在這台裝置的瀏覽器。</p><span class="go">開啟工具　→</span></a>
+</section></main><footer class="wrap"><div class="logo">StudyHub <span>TW</span></div><p>免費學習工具・持續改進中。廣告版位目前是預留區，未實際投放。</p></footer></body></html>
