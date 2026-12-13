@@ -32,6 +32,9 @@ input,textarea,button{font:inherit}input,textarea{background:#0b1426;border:1px 
 <section id="bank" class="view"><div class="toolbar"><button class="secondary" data-view="home">← 回首頁</button><a href="https://kurtislin0720.github.io/history-exam-practice/" style="color:var(--accent);padding:8px">開啟線上作答 ↗</a></div><div class="hero"><div class="eyebrow">📚 QUESTION BANK</div><h1>段考題庫</h1><p>選擇單一單元（25 題），觀看 5 秒廣告後，下載含答案與解析的 PDF。</p></div><section class="panel"><div class="row"><label for="bankChapter">題目範圍</label><select id="bankChapter" style="max-width:100%;flex:1"><option value="all">全部單元</option></select></div><div id="bankCount" class="result">正在載入題庫…</div><div class="ad" id="downloadGate"><strong>ADVERTISEMENT · 廣告版位</strong><p style="margin:8px 0;color:var(--muted)">廣告將在下載時顯示。此處目前為 5 秒預覽流程，尚未串接真實廣告平台。</p><button id="unlockDownload">觀看 5 秒廣告後解鎖 PDF</button><div id="gateStatus" class="note" style="margin-top:10px"></div></div><button id="downloadQuestions" disabled>下載題目＋答案解析 PDF</button><p class="note" style="margin-top:10px">請選擇單一章節（每章 25 題）。PDF 將含題目、選項、正確答案與逐題解析；列印視窗中選「另存為 PDF」。</p></section><section class="panel"><h2>題庫預覽</h2><div id="bankPreview" class="note">載入中…</div></section></section>
 </main><footer class="wrap">StudyHub TW · 免費學習工具</footer>
 <script>
+document.querySelectorAll('[data-view]').forEach(function(btn){btn.addEventListener('click',function(){var id=btn.getAttribute('data-view');document.querySelectorAll('.view').forEach(function(v){v.classList.toggle('active',v.id===id)});window.scrollTo(0,0);});});
+</script>
+<script>
 const $=id=>document.getElementById(id);
 function showView(id){document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v.id===id));window.scrollTo({top:0,behavior:'smooth'});}
 document.querySelectorAll('[data-view]').forEach(btn=>btn.addEventListener('click',()=>showView(btn.dataset.view)));
